@@ -1,1 +1,6 @@
-﻿{"revokedEmails":[],"revokedKeys":[]}
+{
+  "revokedEmails": [
+    "lynh@mindx.net.vn"
+  ],
+  "revokedKeys": []
+}
